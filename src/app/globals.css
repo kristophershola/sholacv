@@ -1,12 +1,12 @@
 :root {
-  --bg-burgundy: #541b2d;
+  --bg-burgundy: #003466;
   --text-cream: #f3f1f1;
   --text-cream-muted: rgba(243, 241, 241, 0.6);
   --text-cream-soft: rgba(243, 241, 241, 0.72);
   --border-cream: rgba(243, 241, 241, 0.2);
-  --text-burgundy-muted: rgba(84, 27, 45, 0.72);
-  --text-burgundy-hover: rgba(84, 27, 45, 0.55);
-  --border-burgundy: rgba(84, 27, 45, 0.18);
+  --text-burgundy-muted: rgba(0, 52, 102, 0.72);
+  --text-burgundy-hover: rgba(0, 52, 102, 0.55);
+  --border-burgundy: rgba(0, 52, 102, 0.18);
   --ease-wildwood: cubic-bezier(0.22, 0.61, 0.36, 1);
   --ease-link: cubic-bezier(0.44, 0, 0.56, 1);
 }
@@ -1297,7 +1297,7 @@ a {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background: linear-gradient(0deg, var(--bg-burgundy) 0%, rgba(84, 27, 45, 0) 100%);
+  background: linear-gradient(0deg, var(--bg-burgundy) 0%, rgba(0, 52, 102, 0) 100%);
 }
 
 .reel-photo {
