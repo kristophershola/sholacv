@@ -73,7 +73,7 @@ function DayCard({ day }: { day: DayEvent }) {
 
       <div className="day-card-occasion">
         <p className="preset-eyebrow">The wedding of</p>
-        <p className="preset-eyebrow">Emily &amp; James</p>
+        <p className="preset-eyebrow">ChristopherShola</p>
         <p className="preset-eyebrow">{day.dayLine}</p>
       </div>
 

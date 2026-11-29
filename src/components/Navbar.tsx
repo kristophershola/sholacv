@@ -68,7 +68,7 @@ export function Navbar({ isOpen, onToggle, onClose }: NavbarProps) {
               onClose();
             }}
           >
-            Emily &amp; James
+            ChristopherShola
           </Link>
 
           <button

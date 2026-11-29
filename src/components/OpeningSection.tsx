@@ -87,7 +87,7 @@ export function OpeningSection() {
           delay={0.05}
           duration={0.9}
           threshold={0.1}
-          segments={[{ text: "Emily\u00A0&\u00A0James" }]}
+          segments={[{ text: "ChristopherShola" }]}
         />
       </div>
     </section>

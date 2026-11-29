@@ -704,8 +704,10 @@ a {
 
 .opening-wordmark {
   width: 100%;
+  font-size: clamp(32px, 10.5vw, 156px);
+  letter-spacing: -0.015em;
+  white-space: nowrap;
   user-select: none;
-  word-break: break-word;
 }
 
 @media (min-width: 810px) and (max-width: 1199.98px) {

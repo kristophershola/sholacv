@@ -15,7 +15,7 @@ export function Footer({ inert = false }: { inert?: boolean }) {
 
       <div className="footer-body">
         <div className="footer-identity">
-          <p className="preset-section-h2 footer-wordmark">Emily &amp; James</p>
+          <p className="preset-section-h2 footer-wordmark">ChristopherShola</p>
           <p className="preset-body-loose footer-note">
             Two days in the Sonoma Valley, and every person who got us here.
             Wildwood Oak, June the fourteenth and fifteenth, two thousand and
@@ -82,7 +82,7 @@ export function Footer({ inert = false }: { inert?: boolean }) {
 
       <div className="footer-credit-bar">
         <p className="preset-eyebrow footer-credit-text">
-          Emily &amp; James · June 14–15, 2027 &nbsp;|&nbsp;{" "}
+          ChristopherShola · June 14–15, 2027 &nbsp;|&nbsp;{" "}
           <a
             href="https://designbyflor.art/"
             target="_blank"
