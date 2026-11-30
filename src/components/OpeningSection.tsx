@@ -52,9 +52,9 @@ export function OpeningSection() {
             duration={0.9}
             threshold={0.2}
             segments={[
-              { text: "We have said forever quietly." },
-              { br: true },
-              { text: "Now we would like to say it out loud." },
+              {
+                text: "Creating bold brands and beautiful experiences that leave a lasting impression.",
+              },
             ]}
           />
         </div>
