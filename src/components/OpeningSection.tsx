@@ -71,7 +71,9 @@ export function OpeningSection() {
                 : { delay: 0.25, duration: 0.8, ease: WILDWOOD_EASE }
             }
           >
-            I create Brands, Websites, and Experiences built to grow your vision.
+            I build brands, websites, and experiences for people with something
+            to say. Thoughtful design and clear strategy, so your brand gets
+            noticed and stays remembered.
           </motion.p>
         </div>
       </div>
