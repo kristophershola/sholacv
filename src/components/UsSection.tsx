@@ -53,8 +53,8 @@ export function UsSection() {
       </div>
 
       <ClipRevealImage
-        src="/media/nyia-meadow.jpg"
-        alt="Emily and James, hand in hand in the meadow"
+        src="/media/hero-tile-1.webp"
+        alt="Laptop showcasing mathematics learning website against a blue sky"
         direction="bottom"
         className="us-portrait"
       />
