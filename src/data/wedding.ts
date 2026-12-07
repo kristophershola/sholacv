@@ -90,8 +90,8 @@ export const MENU_LINKS: MenuLinkItem[] = [
 export const OPENING_TILES: OpeningTile[] = [
   {
     id: "tile-1",
-    src: "/media/nyia-meadow.jpg",
-    alt: "Emily and James, hand in hand",
+    src: "/media/hero-tile-1.webp",
+    alt: "Laptop showcasing mathematics learning website against a blue sky",
     desktopHiddenOnMobile: true,
     delay: 0.05,
     className: "tile-1",
