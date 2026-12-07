@@ -1,13 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond } from "next/font/google";
+import { Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SITE_METADATA } from "@/data/wedding";
 
-const cormorant = Cormorant_Garamond({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
-  weight: ["300", "400", "700"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
+  weight: ["300", "400", "500"],
+  variable: "--font-geist-mono",
   display: "swap",
 });
 
@@ -42,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" dir="ltr" className={cormorant.variable}>
+    <html lang="en" dir="ltr" className={geistMono.variable}>
       <body>{children}</body>
     </html>
   );

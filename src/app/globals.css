@@ -1,4 +1,8 @@
 :root {
+  --font-serif: "Serrif", Georgia, serif;
+  --font-sans: "Another Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), "Geist Mono", "Flexa Mono", monospace;
+
   --bg-burgundy: #003466;
   --text-cream: #f3f1f1;
   --text-cream-muted: rgba(243, 241, 241, 0.6);
@@ -12,9 +16,25 @@
 }
 
 @font-face {
-  font-family: "Aileron";
-  src: url("/fonts/aileron-400.woff2") format("woff2");
-  font-weight: 400;
+  font-family: "Serrif";
+  src: url("/fonts/Serrif-TRIAL-Regular.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Another Sans";
+  src: url("/fonts/afAnotherSans-Medium-Trial.otf") format("opentype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Flexa Mono";
+  src: url("/fonts/GT-Flexa-Mono-Regular-Trial.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
@@ -37,9 +57,14 @@ body {
   padding: 0;
   background-color: var(--bg-burgundy);
   color: var(--text-cream);
-  font-family: "Aileron", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #ffffff;
+  color: #000000;
 }
 
 h1,
@@ -59,120 +84,106 @@ a {
    ========================= */
 
 .font-serif-ot {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
 }
 
 .preset-nav-brand {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 20px;
   font-weight: 400;
-  line-height: 1.2em;
-  letter-spacing: 0px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
 }
 
 .preset-intro-h1 {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 32px;
   font-weight: 400;
-  line-height: 1.3em;
-  letter-spacing: -0.04em;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   color: var(--text-cream);
 }
 
 .preset-section-h2 {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 48px;
   font-weight: 400;
-  line-height: 1.15em;
-  letter-spacing: -0.48px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   color: var(--text-cream);
 }
 
 .preset-display-h2 {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 64px;
   font-weight: 400;
-  line-height: 1.2em;
-  letter-spacing: -0.6px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
   color: var(--text-cream);
 }
 
 .preset-menu-link {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 64px;
   font-weight: 400;
-  line-height: 1.14em;
-  letter-spacing: -1.28px;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
   color: var(--bg-burgundy);
 }
 
 .preset-wordmark {
-  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  font-family: var(--font-serif);
   font-size: 196px;
-  font-weight: 300;
-  line-height: 1.3em;
-  letter-spacing: -2.94px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
   text-align: center;
   color: var(--text-cream);
 }
 
 .preset-body-loose {
-  font-family: "Aileron", sans-serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.9em;
-  letter-spacing: -0.02em;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
   color: var(--text-cream-muted);
 }
 
 .preset-body-compact {
-  font-family: "Aileron", sans-serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.4em;
-  letter-spacing: -0.02em;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
   color: var(--text-cream-muted);
 }
 
 .preset-eyebrow {
-  font-family: "Aileron", sans-serif;
-  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
-  font-size: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
   font-weight: 400;
-  line-height: 1.4em;
-  letter-spacing: 1.2px;
+  line-height: 1.4;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--text-cream);
 }
 
 @media (min-width: 810px) and (max-width: 1199.98px) {
   .preset-intro-h1 {
-    font-size: 28px;
+    font-size: 30px;
   }
   .preset-section-h2 {
     font-size: 40px;
-    letter-spacing: -0.4px;
   }
   .preset-display-h2 {
     font-size: 48px;
-    letter-spacing: -0.45px;
   }
   .preset-menu-link {
     font-size: 48px;
-    letter-spacing: -0.96px;
   }
   .preset-wordmark {
     font-size: 136px;
-    letter-spacing: -2.04px;
   }
 }
 
@@ -181,27 +192,23 @@ a {
     font-size: 18px;
   }
   .preset-intro-h1 {
-    font-size: 24px;
+    font-size: 26px;
   }
   .preset-section-h2 {
     font-size: 32px;
-    letter-spacing: -0.32px;
   }
   .preset-display-h2 {
     font-size: 36px;
-    letter-spacing: -0.34px;
   }
   .preset-menu-link {
-    font-size: 32px;
-    letter-spacing: -0.64px;
+    font-size: 30px;
   }
   .preset-wordmark {
     font-size: 62px;
-    letter-spacing: -0.93px;
   }
   .preset-body-loose,
   .preset-body-compact {
-    font-size: 15px;
+    font-size: 13.5px;
   }
 }
 
@@ -275,17 +282,17 @@ a {
    ========================= */
 
 :where(a, button, input, select, textarea):focus-visible {
-  outline: 2px solid var(--text-cream);
+  outline: 1px dashed rgba(243, 243, 244, 0.6);
   outline-offset: 3px;
 }
 
 .nav-overlay-open :where(a, button):focus-visible {
-  outline: 2px solid var(--bg-burgundy);
+  outline: 1px dashed var(--bg-burgundy);
   outline-offset: 3px;
 }
 
 .site-footer :where(a):focus-visible {
-  outline: 2px solid var(--bg-burgundy);
+  outline: 1px dashed var(--bg-burgundy);
   outline-offset: 3px;
 }
 
@@ -1510,10 +1517,11 @@ a {
   border-bottom: 1px solid var(--border-cream);
   border-radius: 0;
   padding: 0;
-  font-family: "Aileron", sans-serif;
-  font-size: 16px;
+  font-family: var(--font-sans);
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.2em;
+  letter-spacing: 0.01em;
   color: var(--text-cream);
   transition: border-color 0.25s var(--ease-wildwood);
 }
@@ -1715,6 +1723,10 @@ a {
 
 .footer-link,
 .footer-static-item {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
   color: var(--bg-burgundy);
   text-decoration: none;
   white-space: pre;
