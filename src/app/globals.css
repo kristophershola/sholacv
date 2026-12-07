@@ -678,7 +678,7 @@ a {
 }
 
 .opening-h1-wrap {
-  max-width: 460px;
+  max-width: 680px;
   width: 100%;
   text-align: center;
   text-wrap: balance;
@@ -739,7 +739,7 @@ a {
     padding: 72px 24px 0 24px;
   }
   .opening-h1-wrap {
-    max-width: 342px;
+    max-width: 480px;
   }
   .opening-names {
     padding: 0 24px;
