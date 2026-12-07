@@ -71,8 +71,7 @@ export function OpeningSection() {
                 : { delay: 0.25, duration: 0.8, ease: WILDWOOD_EASE }
             }
           >
-            Join us in the Sonoma Valley as we marry, under the oaks, with
-            everyone we love close by.
+            I create Brands, Websites, and Experiences built to grow your vision.
           </motion.p>
         </div>
       </div>
